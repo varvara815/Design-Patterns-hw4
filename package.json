@@ -1,0 +1,17 @@
+{
+  "name": "designpatternshw4",
+  "version": "1.0.0",
+  "description": "Credit application processing system using design patterns",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
